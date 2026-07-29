@@ -91,8 +91,6 @@ Director (1) ─────< (N) Película
 Un director puede tener varias películas asociadas. Cada película pertenece a un único director.
 
 ## Estructura del proyecto
-
-
 peliculas-backend/
 ├── api/            # Serializers, ViewSets y rutas de la API REST
 ├── config/         # Configuración del proyecto (settings, urls raíz)
