@@ -92,26 +92,18 @@ Un director puede tener varias películas asociadas. Cada película pertenece a 
 
 ## Estructura del proyecto
 
-
-## Estructura del proyecto
-
 peliculas-backend/
-├── api/
-│   ├── serializers.py
-│   ├── views.py
-│   └── urls.py
-├── peliculas/
-│   ├── models.py
-│   ├── admin.py
-│   └── migrations/
-├── config/
-│   ├── settings.py
-│   ├── urls.py
-│   └── wsgi.py
-├── media/
-├── manage.py
-└── requirements.txt
+├── api/            # Serializers, ViewSets y rutas de la API REST
 
+├── config/         # Configuración del proyecto (settings, urls raíz)
+
+├── peliculas/      # App con los modelos Director y Película
+
+├── media/          # Pósters subidos (generado automáticamente)
+
+├── manage.py
+
+└── requirements.txt
 
 ## Autores
 
