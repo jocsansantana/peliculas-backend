@@ -91,11 +91,13 @@ Director (1) ─────< (N) Película
 Un director puede tener varias películas asociadas. Cada película pertenece a un único director.
 
 ## Estructura del proyecto
+
+
 peliculas-backend/
-├── api/            # Serializers, ViewSets y rutas de la API REST
-├── config/         # Configuración del proyecto (settings, urls raíz)
-├── peliculas/      # App con los modelos Director y Película
-├── media/          # Pósters subidos (generado automáticamente)
+├── api/                 # Serializers, ViewSets y rutas de la API REST
+├── peliculas/           # App con los modelos Director y Película
+├── config/              # Configuración del proyecto (settings, urls, etc.)
+├── media/               # Pósters subidos (generado automáticamente)
 ├── manage.py
 └── requirements.txt
 
